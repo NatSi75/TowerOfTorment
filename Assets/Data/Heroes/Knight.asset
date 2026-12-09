@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15d809cf165e37a4d868b1a2c4f59565, type: 3}
+  m_Name: Knight
+  m_EditorClassIdentifier: 
+  <Name>k__BackingField: Knight
+  <Description>k__BackingField: 'A relentless warrior wielding a serrated, blood-stained blade. Excels in close combat, rending flesh to inflict devastating Bleed effects on his foes over time. '
+  <Image>k__BackingField: {fileID: 412434694075372973, guid: e97346f9b5b271f4e93cf39e567616cb, type: 3}
+  flipSprite: 0
+  <Animator>k__BackingField: {fileID: 9100000, guid: 2a3d4fcc3059ae8429a1ab49c3e45a8e, type: 2}
+  <Health>k__BackingField: 75
+  <Torment>k__BackingField: 0
+  <MaxTorment>k__BackingField: 50
+  scaleX: 7
+  scaleY: 7
+  <Deck>k__BackingField:
+  - {fileID: 11400000, guid: 11b515fbd5eb28641b5e3d4c33b966d2, type: 2}
+  - {fileID: 11400000, guid: 11b515fbd5eb28641b5e3d4c33b966d2, type: 2}
+  - {fileID: 11400000, guid: 11b515fbd5eb28641b5e3d4c33b966d2, type: 2}
+  - {fileID: 11400000, guid: 11b515fbd5eb28641b5e3d4c33b966d2, type: 2}
+  - {fileID: 11400000, guid: 11b515fbd5eb28641b5e3d4c33b966d2, type: 2}
+  - {fileID: 11400000, guid: d3a468c903222864e80f6bae5fa0b30b, type: 2}
+  - {fileID: 11400000, guid: d3a468c903222864e80f6bae5fa0b30b, type: 2}
+  - {fileID: 11400000, guid: d3a468c903222864e80f6bae5fa0b30b, type: 2}
+  - {fileID: 11400000, guid: d3a468c903222864e80f6bae5fa0b30b, type: 2}
+  - {fileID: 11400000, guid: d3a468c903222864e80f6bae5fa0b30b, type: 2}
+  - {fileID: 11400000, guid: 178562e7f36c50d4dbd696e36832c2a2, type: 2}
+  - {fileID: 11400000, guid: fbcf092eebfff624095f1486719d2bf4, type: 2}
+  <RelicHero>k__BackingField: {fileID: 11400000, guid: 2fb6e634d3f5df04fbaf408616cdbddc, type: 2}
+  <RelicHeroUpgrade>k__BackingField: {fileID: 11400000, guid: 6d6d2dacd3275754c8df5d6b7c0f5f7d, type: 2}
